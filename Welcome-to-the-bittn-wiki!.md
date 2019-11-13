@@ -1,1 +1,0 @@
-* [Documents](https://github.com/pinenut-programming-language/bittn/wiki/DoumentsIndex)
