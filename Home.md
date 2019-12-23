@@ -1,6 +1,8 @@
 bittn programming languageのwikiへようこそ
 
 [English](https://translate.google.com/translate?hl=en&sl=ja&tl=en&u=https%3A%2F%2Fgithub.com%2Fpinenut-programming-language%2Fbittn%2Fwiki)
+[日本語](https://github.com/pinenut-programming-language/bittn/wiki)
+
 
 ## ドキュメント
 1. [bittnとは](https://github.com/pinenut-programming-language/bittn/wiki/bittnとは)
