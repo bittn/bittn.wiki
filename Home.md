@@ -10,7 +10,13 @@ bittn programming languageのwikiへようこそ
 2. [bikeとは](https://github.com/pinenut-programming-language/bittn/wiki/bikeとは)
 
 ## Versions
-### latest(2.1)
+### latest(2.1.2)
+
+[v2.1.2 release](https://github.com/pinenut-programming-language/bittn/releases/tag/v2.1.2)
+
+[インストール方法](https://github.com/pinenut-programming-language/bittn/wiki/%E5%B0%8E%E5%85%A5%E6%96%B9%E6%B3%95(2.1.2))
+
+### 2.1
 
 [sources](https://github.com/pinenut-programming-language/bittn/)
 
