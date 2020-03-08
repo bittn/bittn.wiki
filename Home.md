@@ -5,7 +5,7 @@ bittn programming languageのwikiへようこそ
 [日本語](https://github.com/pinenut-programming-language/bittn/wiki)
 
 
-## [ドキュメント](http://bittn.github.io)
+**[ドキュメント](http://bittn.github.io)**
 
 ## Versions
 ### latest(3.0.0)
